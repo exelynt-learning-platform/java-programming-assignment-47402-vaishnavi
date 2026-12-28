@@ -14,7 +14,12 @@ git log --oneline
 
 Output:
 
-(Paste your actual output here after making the third commit.)
+PS C:\Users\vaishnavi rajguru\java-programming-assignment-47402-vaishnavi> git log --oneline
+937a3ea (HEAD -> tracking-changes-with-git-week1-54) Document Git commit history and beginner mistakes
+ef3440b Add ratings for sci-fi movies
+4a5524e Add five sci-fi movies to watchlist
+4453fb8 (origin/tracking-changes-with-git-week1-54, origin/main, origin/HEAD, main) Initial commit
+PS C:\Users\vaishnavi rajguru\java-programming-assignment-47402-vaishnavi>
 
 ## 3. Common Beginner Mistakes
 
