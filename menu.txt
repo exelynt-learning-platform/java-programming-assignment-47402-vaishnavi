@@ -1,0 +1,11 @@
+
+MENU
+
+Main Course
+1. Paneer Butter Masala
+2. Veg Biryani
+3. Masala Dosa
+
+Beverages
+1. Cold Coffee
+2. Fresh Lime Soda
