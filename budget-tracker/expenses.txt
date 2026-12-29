@@ -1,0 +1,5 @@
+Groceries - 2500
+Electricity - 1200
+Internet - 800
+Transport - 1500
+Shopping - 2000
